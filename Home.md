@@ -7,5 +7,5 @@
 7. [命名约定](https://github.com/zhuxibrian/cplusplus-style-guide/wiki/%E5%91%BD%E5%90%8D%E7%BA%A6%E5%AE%9A)
 8. [注释](https://github.com/zhuxibrian/cplusplus-style-guide/wiki/%E6%B3%A8%E9%87%8A)
 9. [格式](https://github.com/zhuxibrian/cplusplus-style-guide/wiki/%E6%A0%BC%E5%BC%8F)
-6. [规则特例](https://github.com/zhuxibrian/cplusplus-style-guide/wiki/%E8%A7%84%E5%88%99%E7%89%B9%E4%BE%8B)
+10. [规则特例](https://github.com/zhuxibrian/cplusplus-style-guide/wiki/%E8%A7%84%E5%88%99%E7%89%B9%E4%BE%8B)
 
